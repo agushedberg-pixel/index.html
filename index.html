@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Hedberg — Lolla 2026</title>
+    <!-- Meta tags para WhatsApp/Instagram -->
+    <meta property="og:title" content="Guía Hedberg ⚡ Lollapalooza 2026">
+    <meta property="og:description" content="Horarios, ruta recomendada y checklist para Augusta, Steffany y Bayron.">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f0fafe; --surface: #ffffff; --border: rgba(0,0,0,0.08);
+            --text: #1a1a2e; --muted: #6b7a8d; --yellow: #f9c800;
+            --cenco: #e91e8c; --banco: #1565c0; --alt: #e65100; --perry: #6a1b9a;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background: var(--bg); font-family: 'DM Sans', sans-serif; color: var(--text); max-width: 520px; margin: 0 auto; padding: 16px 12px 80px; }
+        .hdr { background: var(--yellow); border-radius: 16px; padding: 18px 20px; margin-bottom: 14px; text-align: center; }
+        .hdr h1 { font-family: 'Bebas Neue', sans-serif; font-size: 38px; color: #000; }
+        .btn-wa { background: #25d366; color: white; display: block; text-align: center; padding: 12px; border-radius: 10px; text-decoration: none; font-weight: bold; margin: 10px 0; font-size: 14px; }
+        .tabs { display: flex; gap: 5px; margin-bottom: 14px; overflow-x: auto; }
+        .tab { padding: 8px 13px; border-radius: 20px; font-size: 11px; font-weight: 700; border: 1.5px solid var(--border); background: var(--surface); cursor: pointer; white-space: nowrap; }
+        .tab.active { background: var(--yellow); border-color: transparent; }
+        .section { display: none; }
+        .section.active { display: block; }
+        .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
+        .ruta-box { background: #fff3e0; border: 2px solid #e65100; border-radius: 12px; padding: 12px; margin-bottom: 15px; }
+        .ruta-box h3 { color: #e65100; font-size: 14px; margin-bottom: 5px; text-transform: uppercase; }
+        .stage-row { display: grid; grid-template-columns: 40px repeat(4, 1fr); gap: 2px; margin-bottom: 5px; font-size: 8px; font-weight: bold; text-align: center; }
+        .t-row { display: grid; grid-template-columns: 40px repeat(4, 1fr); gap: 2px; min-height: 35px; border-bottom: 1px solid #eee; align-items: center; }
+        .time { font-size: 10px; font-weight: bold; color: var(--muted); }
+        .slot { border-radius: 4px; padding: 4px; font-size: 8px; text-align: center; font-weight: 800; height: 100%; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+        .hed { background: #000 !important; color: #fff !important; border: 2px solid var(--yellow); }
+        .s-c { background: #fce8f3; color: var(--cenco); }
+        .s-a { background: #fff0e6; color: var(--alt); }
+        .s-p { background: #f3e8ff; color: var(--perry); }
+        .cl-i { display: flex; align-items: center; gap: 10px; padding: 10px; background: white; border-radius: 10px; margin-bottom: 5px; cursor: pointer; border: 1px solid #eee; }
+        .cl-i.done { opacity: 0.5; text-decoration: line-through; }
+    </style>
+</head>
+<body>
+    <div class="hdr">
+        <h1>GUÍA HEDBERG ⚡</h1>
+        <p style="font-size: 11px; font-weight: bold;">Augusta · Steffany · Bayron</p>
+    </div>
+
+    <a href="https://wa.me/56912345678" class="btn-wa">📲 Chat Grupal Lolla (WhatsApp)</a>
+
+    <div class="tabs">
+        <div class="tab active" onclick="show(0)">📅 Horarios & Ruta</div>
+        <div class="tab" onclick="show(1)">🗺️ Mapa</div>
+        <div class="tab" onclick="show(2)">✅ Checklist</div>
+    </div>
+
+    <div id="s0" class="section active">
+        <div class="ruta-box">
+            <h3>🚀 ESTA ES NUESTRA RUTA:</h3>
+            <p style="font-size: 12px; line-height: 1.4;">
+                16:00 <b>LANY</b> (Alt) → 18:00 <b>RUEL</b> (Cenco) → 19:00 <b>HORSEGIRL</b> (Perry) → 
+                20:00 <b>DOECHII</b> (Cenco) → 21:30 <b>BEN BÖHMER</b> (Perry) → 22:15 <b>SABRINA</b> (Cenco)
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="stage-row">
+                <div>Hora</div><div style="color:var(--cenco)">CENCO</div><div style="color:var(--alt)">ALT</div><div style="color:var(--perry)">PERRY</div><div>LOTUS</div>
+            </div>
+            <div class="t-row">
+                <div class="time">16:00</div>
+                <div class="slot s-c">GEPE</div>
+                <div class="slot hed">★ LANY</div>
+                <div class="slot s-p">SASKE</div>
+                <div class="slot">CONSEQ.</div>
+            </div>
+            <div class="t-row">
+                <div class="time">18:00</div>
+                <div class="slot hed">★ RUEL</div>
+                <div class="slot s-a">VIAGRA B.</div>
+                <div class="slot s-p">SIX SEX</div>
+                <div class="slot">DRINK</div>
+            </div>
+            <div class="t-row">
+                <div class="time">19:00</div>
+                <div class="slot">---</div>
+                <div class="slot">---</div>
+                <div class="slot hed">★ HORSEGIRL</div>
+                <div class="slot">AMIGO</div>
+            </div>
+            <div class="t-row">
+                <div class="time">20:00</div>
+                <div class="slot hed">🔥 DOECHII</div>
+                <div class="slot s-a">MEN I TRUST</div>
+                <div class="slot s-p">BUNT</div>
+                <div class="slot">---</div>
+            </div>
+            <div class="t-row">
+                <div class="time">21:30</div>
+                <div class="slot">---</div>
+                <div class="slot">---</div>
+                <div class="slot hed">🔥 BEN BÖHMER</div>
+                <div class="slot">---</div>
+            </div>
+            <div class="t-row">
+                <div class="time">22:15</div>
+                <div class="slot hed">⭐ SABRINA</div>
+                <div class="slot s-a">TOM M.</div>
+                <div class="slot">---</div>
+                <div class="slot">GONDWANA</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="s1" class="section">
+        <div class="card">
+            <p style="text-align: center; padding: 20px;">[ Aquí puedes subir una captura del mapa oficial ]</p>
+        </div>
+    </div>
+
+    <div id="s2" class="section">
+        <div class="cl-i" onclick="this.classList.toggle('done')">💳 Cargar Cashless</div>
+        <div class="cl-i" onclick="this.classList.toggle('done')">🔋 Powerbank cargado</div>
+        <div class="cl-i" onclick="this.classList.toggle('done')">🧴 Bloqueador Solar</div>
+        <div class="cl-i" onclick="this.classList.toggle('done')">📱 QR del ticket (Screenshot)</div>
+        <div class="cl-i" onclick="this.classList.toggle('done')">👟 Zapatillas cómodas</div>
+    </div>
+
+    <script>
+        function show(id) {
+            document.querySelectorAll('.tab').forEach((t, i) => {
+                t.classList.toggle('active', i === id);
+            });
+            document.querySelectorAll('.section').forEach((s, i) => {
+                s.classList.toggle('active', i === id);
+            });
+        }
+    </script>
+</body>
+</html>
